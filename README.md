@@ -17,3 +17,5 @@ Bar Charts
 Tools Used:  
 SAS
 
+Future Improvements:  Currently, this program only creates one macro for analysis, but there is a lot of potential analysis in this data. I would defenitely see the creation of additional macros to conduct other kinds of analysis helpful, with potential examples creating different visualizations, or perhaps talking about data at the team level rather than the individual player level. Comparing statistics between years could also be very helpful, with examples being analyzing roster changes, trends, and other variables, and how they affected a team's performance over time.
+
