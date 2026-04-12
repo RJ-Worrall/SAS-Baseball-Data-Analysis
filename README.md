@@ -11,7 +11,7 @@ Descritpion:  This code requires no prior setup, as all functionality is contain
 File Description:  Each zipfile contains yearly data for each MLB team, contained in EVA/EVN and ROS Files. The SAS program itself extracts the data from the EVA/EVN files.
 
 Primary Features:  
-Tables 
+Tables   
 Bar Charts
 
 Tools Used:  
