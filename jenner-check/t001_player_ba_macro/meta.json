@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_player_ba_macro",
+  "source_file": "ProjectFinalDraft2-1.sas",
+  "source_blob_sha": "83fbec6a43e15a9bb028bf5f3fee4fa522ba03ea",
+  "source_commit": "ea7933f7c96d315a7225601db1d0d5145071dd1b",
+  "tier": "real_data",
+  "notes": "Runs the repo's %player_ba macro unchanged except for the data source: the macro's filename-zip read of C:\\Users\\rj2wo\\OneDrive\\Desktop\\STA 402\\&year.eve.zip is replaced with an inline DATALINES block of 94 real Retrosheet event lines sampled from the repo's own 2009eve.zip (2009NYA.EVA, Derek Jeter), spanning 3 months and 9 opponents. Exercises the full pipeline: line parsing, PRXMATCH hit/at-bat classification, PROC SQL batting-average summaries by month and opponent, and two PROC SGPLOT VBAR charts. Macro call is the author's own example %player_ba(year=2009, player_name=Derek Jeter). Produces ba_by_month (3 rows), ba_by_opp (9 rows), and 2 charts."
+}
