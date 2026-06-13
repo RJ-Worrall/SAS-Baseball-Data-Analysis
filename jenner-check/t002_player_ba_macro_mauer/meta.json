@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_player_ba_macro_mauer",
+  "source_file": "ProjectFinalDraft2-1.sas",
+  "source_blob_sha": "83fbec6a43e15a9bb028bf5f3fee4fa522ba03ea",
+  "source_commit": "ea7933f7c96d315a7225601db1d0d5145071dd1b",
+  "tier": "real_data",
+  "notes": "Second exercise of the same %player_ba macro for a different player/year, demonstrating the &year and &player_name parameters. Macro filename-zip read replaced with an inline DATALINES block of 95 real Retrosheet event lines from the repo's own 2015eve.zip (2015MIN.EVA, Joe Mauer), spanning 4 months and 10 opponents. Macro call is the author's documented example %player_ba(year=2015, player_name=Joe Mauer). Produces ba_by_month (4 rows), ba_by_opp (10 rows), and 2 PROC SGPLOT charts."
+}

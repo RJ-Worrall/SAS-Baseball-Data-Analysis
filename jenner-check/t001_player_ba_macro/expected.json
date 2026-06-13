@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-13T22:18:28Z",
+  "_captured_run_id": "r_019ec30f48c973a185fb50258c0f08d6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 94 rows from DATALINES.",
+    "NOTE: Wrote events_raw (94 rows, 1 columns).",
+    "NOTE: Table ba_by_month created.",
+    "NOTE: Table ba_by_opp created.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
